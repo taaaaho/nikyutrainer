@@ -53,3 +53,8 @@ li { margin: 0.3em 0; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
 footer .inner { padding-top: 20px; padding-bottom: 32px; }
 .nowrap { white-space: nowrap; }
+
+/* App Store へのボタン(サポートページの先頭) */
+.appstore { margin: 12px 0 20px; }
+.appstore-btn { display: inline-block; padding: 10px 18px; border-radius: 10px; background: #111; color: #fff; font-weight: 700; text-decoration: none; }
+.appstore-btn:hover { opacity: .85; }
