@@ -72,6 +72,7 @@ def page(fname: str, title: str, body: str, desc: str) -> None:
 
 SUPPORT = f"""<h2>サポート</h2>
 <p class="appstore"><a class="appstore-btn" href="{APP_STORE_URL}">App Storeでダウンロード</a></p>
+<p>試験の概要・2027年4月の改定・合格率とアプリの紹介は、<a href="https://takeiho.com/apps/boki2/">簿記2級 図で解く計算問題のページ(takeiho.com)</a>にまとめています。</p>
 <p>「{APP}」は、日商簿記検定2級の計算問題(第2問〜第5問)を、図を埋めてから解く iPhone・iPad 向けの学習アプリです。連結会計・財務諸表・原価計算・差異分析・CVP分析など18種類の計算問題を毎回ちがう数字で出題し、BOX図・タイムテーブル・シュラッター図などの空欄を先に埋めてから解答の表に進めます。仕訳(第1問・第4問)と90分の模擬試験も、ネット試験と同じ形式で練習できます。</p>
 
 <div class="card">
